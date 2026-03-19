@@ -1,5 +1,5 @@
 {
-  "name": "new-ghost-project",
+  "name": "dia-browser",
   "description": "Skeleton Ghost Theme",
   "version": "0.10.0",
   "engines": {
@@ -38,7 +38,7 @@
     "release": "npm version minor --no-git-tag-version && npm run zip && git add . && git commit -m \"v$(node -p 'require(\"./package.json\").version')\" && git push"
   },
   "dependencies": {
-    "@tailwindcss/forms": "^0.5.10",
+    "@tailwindcss/forms": "^0.5.11",
     "@tailwindcss/typography": "^0.5.19",
     "@tailwindcss/vite": "^4.1.14",
     "@tryghost/content-api": "^1.12.0",

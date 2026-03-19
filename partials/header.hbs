@@ -1,61 +1,136 @@
-<header class="px-5 sm:px-6 bg-bgr text-typ whitespace-nowrap" data-header
-  x-init="$nextTick(() => { initDropdown($el, 'z-50 min-w-[calc(100%_+_24px)] absolute top-0 flex flex-col gap-0.5 shadow-2xl rounded-theme bg-bgr py-2 px-1.5 -ml-2 mt-11 opacity-0 invisible translate-y-1 transition-all') })">
-  <div class="max-w-site mx-auto py-4 md:py-6 flex items-center justify-between relative">
+<header class="py-8">
 
-    {{!-- Brand --}}
-    <div class="justify-self-start" data-header-brand>
-      <a class="flex items-center gap-2 font-semibold" href="{{@site.url}}" data-brand>
-        {{> logo loading="eager"}}
-      </a>
+  <div class="border-b border-neutral-300">
+    <div class="max-w-site mx-auto px-6 flex items-center justify-between pb-6">
+
+      <!-- DESKTOP -->
+      <div class="hidden min-[1100px]:flex gap-8">
+
+        <!-- LEFT -->
+        <div class="flex items-center gap-3 text-14 text-neutral-600">
+
+          <svg class="w-6 h-6 opacity-70" fill="none" stroke="currentColor" stroke-width="1.2">
+            <circle cx="12" cy="12" r="9"></circle>
+            <path d="M12 7v5l3 3"></path>
+          </svg>
+
+          <span class="tracking-tight">{{date format="MMMM D, YYYY"}}</span>
+
+          <span class="opacity-50">•</span>
+
+          <svg class="w-6 h-6 opacity-70" fill="none" stroke="currentColor" stroke-width="1.2">
+            <path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10z"></path>
+            <circle cx="12" cy="11" r="2.5"></circle>
+          </svg>
+
+          <span>Brooklyn, USA</span>
+        </div>
+
+        <!-- CENTER -->
+        <div class="text-center">
+          <h1 class="text-7xl font-semibold tracking-tight">
+            Dia Weekly
+          </h1>
+        </div>
+
+        <!-- RIGHT -->
+        <div class="flex items-center gap-6 text-14 text-neutral-600">
+
+          <div class="flex items-center gap-0">
+            <span class="mr-2">Issue No.</span>
+            <span class="w-6 h-6 flex items-center justify-center border border-neutral-300 rounded-full text-[12px]">
+              0
+            </span>
+            <span class="w-6 h-6 flex items-center justify-center border border-neutral-300 rounded-full text-[12px]">
+              1
+            </span>
+            <span class="w-6 h-6 flex items-center justify-center border border-neutral-300 rounded-full text-[12px]">
+              6
+            </span>
+          </div>
+
+          <div class="flex items-center gap-0">
+            <span class="mr-2">App Version</span>
+            <span class="w-6 h-6 flex items-center justify-center border border-neutral-300 rounded-full text-[12px]">
+              1
+            </span>
+            <span class="w-6 h-6 flex items-center justify-center border border-neutral-300 rounded-full text-[12px]">
+              22
+            </span>
+            <span class="w-6 h-6 flex items-center justify-center border border-neutral-300 rounded-full text-[12px]">
+              0
+            </span>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- MOBILE  -->
+      <div class="min-[1100px]:hidden px-4 pt-2">
+
+        <!-- TOP ROW -->
+        <div class="flex items-center justify-between text-[12px] text-neutral-600 gap-3 overflow-x-auto">
+
+          <!-- LEFT: Issue -->
+          <div class="flex items-center gap-1 shrink-0">
+            <span
+              class="w-5 h-5 flex items-center justify-center border border-neutral-300 rounded-full text-[10px]">0</span>
+            <span
+              class="w-5 h-5 flex items-center justify-center border border-neutral-300 rounded-full text-[10px]">1</span>
+            <span
+              class="w-5 h-5 flex items-center justify-center border border-neutral-300 rounded-full text-[10px]">6</span>
+          </div>
+
+          <!-- App Version -->
+          <div class="flex items-center gap-1 shrink-0">
+            <span class="mr-1">App</span>
+            <span
+              class="w-5 h-5 flex items-center justify-center border border-neutral-300 rounded-full text-[10px]">1</span>
+            <span
+              class="w-5 h-5 flex items-center justify-center border border-neutral-300 rounded-full text-[10px]">22</span>
+            <span
+              class="w-5 h-5 flex items-center justify-center border border-neutral-300 rounded-full text-[10px]">0</span>
+          </div>
+
+          <!-- Date -->
+          <div class="flex items-center gap-1 shrink-0">
+            <svg class="w-6 h-6 opacity-70" fill="none" stroke="currentColor" stroke-width="1.2">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M12 7v5l3 3"></path>
+            </svg>
+            <span class="whitespace-nowrap">
+              {{date format="MMMM D, YYYY"}}
+            </span>
+          </div>
+
+          <!-- Location -->
+          <div class="flex items-center gap-1 shrink-0">
+            <svg class="w-6 h-6 opacity-70" fill="none" stroke="currentColor" stroke-width="1.2">
+              <path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10z"></path>
+              <circle cx="12" cy="11" r="2.5"></circle>
+            </svg>
+            <span class="whitespace-nowrap">
+              Brooklyn, USA
+            </span>
+          </div>
+
+        </div>
+
+        <!-- TITLE -->
+        <h1 class="text-4xl font-semibold text-center tracking-tight mt-4">
+          Dia Weekly
+        </h1>
+
+      </div>
+
     </div>
-
-    {{!-- Right side (navigation and sign in button) --}}
-    <div class="ml-auto hidden md:flex items-center gap-12">
-
-      <nav class="text-sm" data-nav="header">
-        {{navigation
-        ul_class="flex items-center gap-12"
-        li_class="relative"
-        a_class="py-2"
-        }}
-      </nav>
-
-      {{#if @member}}
-      <button class="px-4 py-2 rounded-theme bg-bgr-tone hover:bg-bgr-tone/80 text-sm font-semibold"
-        data-portal="account">
-        Account
-      </button>
-      {{else}}
-      <a class="px-4 py-2 rounded-theme bg-[#5b4bb7] text-white text-sm font-semibold hover:opacity-90" href="/ghost/">
-        Sign in
-      </a>
-      {{/if}}
-
-    </div>
-
-    {{!-- Member/User button --}}
-    {{#if @member}}
-    <button
-      class="relative flex items-center justify-center size-8 md:size-9 hover:bg-bgr-tone cursor-pointer rounded-theme"
-      data-portal="account" aria-label="{{@member.name}}">
-      {{#if @member.avatar_image}}
-      <img class="relative size-7 md:size-8 rounded-theme z-[2]" src="{{@member.avatar_image}}" alt="{{@member.name}}">
-      {{/if}}
-      {{>icon name="user" icon_class="absolute z-1 size-5 stroke-2 inset-1.5 md:inset-2"}}
-    </button>
-    {{/if}}
-
-    {{!-- Menu button --}}
-    <button
-      class="flex flex-col items-center gap-1 size-8 p-1 md:p-2 md:size-9 justify-center rounded-theme group md:hidden transition-transform hover:bg-bgr-tone cursor-pointer"
-      data-menu-toggle aria-label="{{t " Menu toggle"}}" aria-expanded="false" aria-haspopup="true" aria-controls="menu"
-      @click="menuOpen = !menuOpen" :aria-expanded="menuOpen.toString()">
-      <span class="relative pointer-events-none h-0.5 rounded-sm bg-typ w-4 transition-transform"
-        :class="menuOpen ? 'rotate-45 translate-y-0.75' : ''"></span>
-      <span class="relative pointer-events-none h-0.5 rounded-sm bg-typ w-4 transition-transform"
-        :class="menuOpen ? '-rotate-45 -translate-y-0.75' : ''"></span>
-    </button>
   </div>
 
+  <!-- SUBTEXT BELOW BORDER -->
+  <div class="text-center pt-4 text-[14px] text-neutral-500">
+    <span>New features</span>
+    <span class="mx-2 text-neutral-400">○</span>
+    <span>Every week</span>
   </div>
+
 </header>
