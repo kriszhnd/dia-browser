@@ -1,129 +1,122 @@
-<header class="py-8">
+<header class="pt-4">
 
   <div class="border-b border-neutral-300">
-    <div class="max-w-site mx-auto px-6 flex items-center justify-between pb-6">
+    <div class="max-w-site mx-auto px-6 pb-4 block min-[1100px]:flex min-[1100px]:items-center min-[1100px]:justify-center">
 
       <!-- DESKTOP -->
-      <div class="hidden min-[1100px]:flex gap-8">
+      <div class="hidden min-[1100px]:flex items-center justify-between gap-8">
 
-        <!-- LEFT -->
-        <div class="flex items-center gap-3 text-14 text-neutral-600">
+      <!-- LEFT -->
+      <div class="flex-1 flex items-center gap-3 text-[12px] text-neutral-600">
 
-          <svg class="w-6 h-6 opacity-70" fill="none" stroke="currentColor" stroke-width="1.2">
-            <circle cx="12" cy="12" r="9"></circle>
-            <path d="M12 7v5l3 3"></path>
-          </svg>
+        <svg class="w-6 h-6 opacity-70" fill="none" stroke="currentColor" stroke-width="1.2">
+          <circle cx="12" cy="12" r="9"></circle>
+          <path d="M12 7v5l3 3"></path>
+        </svg>
 
-          <span class="tracking-tight">{{date format="MMMM D, YYYY"}}</span>
+        <span class="tracking-tight">{{date format="MMMM D, YYYY"}}</span>
 
-          <span class="opacity-50">•</span>
+        <span class="opacity-50">•</span>
 
-          <svg class="w-6 h-6 opacity-70" fill="none" stroke="currentColor" stroke-width="1.2">
-            <path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10z"></path>
-            <circle cx="12" cy="11" r="2.5"></circle>
-          </svg>
+        <svg class="w-6 h-6 opacity-70" fill="none" stroke="currentColor" stroke-width="1.2">
+          <path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10z"></path>
+          <circle cx="12" cy="11" r="2.5"></circle>
+        </svg>
 
-          <span>Brooklyn, USA</span>
-        </div>
-
-        <!-- CENTER -->
-        <div class="text-center">
-          <h1 class="text-7xl font-semibold tracking-tight">
-            Dia Weekly
-          </h1>
-        </div>
-
-        <!-- RIGHT -->
-        <div class="flex items-center gap-6 text-14 text-neutral-600">
-
-          <div class="flex items-center gap-0">
-            <span class="mr-2">Issue No.</span>
-            <span class="w-6 h-6 flex items-center justify-center border border-neutral-300 rounded-full text-[12px]">
-              0
-            </span>
-            <span class="w-6 h-6 flex items-center justify-center border border-neutral-300 rounded-full text-[12px]">
-              1
-            </span>
-            <span class="w-6 h-6 flex items-center justify-center border border-neutral-300 rounded-full text-[12px]">
-              6
-            </span>
-          </div>
-
-          <div class="flex items-center gap-0">
-            <span class="mr-2">App Version</span>
-            <span class="w-6 h-6 flex items-center justify-center border border-neutral-300 rounded-full text-[12px]">
-              1
-            </span>
-            <span class="w-6 h-6 flex items-center justify-center border border-neutral-300 rounded-full text-[12px]">
-              22
-            </span>
-            <span class="w-6 h-6 flex items-center justify-center border border-neutral-300 rounded-full text-[12px]">
-              0
-            </span>
-          </div>
-
-        </div>
+        <span>Brooklyn, USA</span>
       </div>
 
-      <!-- MOBILE  -->
-      <div class="min-[1100px]:hidden px-4 pt-2">
+      <!-- CENTER -->
+      <div class="flex-1 text-center">
+        <h1 class="text-7xl font-semibold tracking-tight whitespace-nowrap">
+          Dia Weekly
+        </h1>
+      </div>
 
-        <!-- TOP ROW -->
-        <div class="flex items-center justify-between text-[12px] text-neutral-600 gap-3 overflow-x-auto">
+      <!-- RIGHT -->
+      <div class="flex-1 flex items-center justify-end gap-6 text-[12px] text-neutral-600">
 
-          <!-- LEFT: Issue -->
-          <div class="flex items-center gap-1 shrink-0">
-            <span
-              class="w-5 h-5 flex items-center justify-center border border-neutral-300 rounded-full text-[10px]">0</span>
-            <span
-              class="w-5 h-5 flex items-center justify-center border border-neutral-300 rounded-full text-[10px]">1</span>
-            <span
-              class="w-5 h-5 flex items-center justify-center border border-neutral-300 rounded-full text-[10px]">6</span>
-          </div>
+        <div class="flex items-center gap-0">
+          <span class="mr-2 whitespace-nowrap">Issue No.</span>
+          <span class="w-6 h-6 flex items-center justify-center border border-neutral-300 rounded-full text-[12px]">
+            0
+          </span>
+          <span class="w-6 h-6 flex items-center justify-center border border-neutral-300 rounded-full text-[12px]">
+            1
+          </span>
+          <span class="w-6 h-6 flex items-center justify-center border border-neutral-300 rounded-full text-[12px]">
+            6
+          </span>
+        </div>
 
-          <!-- App Version -->
-          <div class="flex items-center gap-1 shrink-0">
-            <span class="mr-1">App</span>
-            <span
-              class="w-5 h-5 flex items-center justify-center border border-neutral-300 rounded-full text-[10px]">1</span>
-            <span
-              class="w-5 h-5 flex items-center justify-center border border-neutral-300 rounded-full text-[10px]">22</span>
-            <span
-              class="w-5 h-5 flex items-center justify-center border border-neutral-300 rounded-full text-[10px]">0</span>
-          </div>
+        <div class="flex items-center gap-0">
+          <span class="mr-2 whitespace-nowrap">App Version</span>
+          <span class="w-6 h-6 flex items-center justify-center border border-neutral-300 rounded-full text-[12px]">
+            1
+          </span>
+          <span class="w-6 h-6 flex items-center justify-center border border-neutral-300 rounded-full text-[12px]">
+            22
+          </span>
+          <span class="w-6 h-6 flex items-center justify-center border border-neutral-300 rounded-full text-[12px]">
+            0
+          </span>
+        </div>
 
-          <!-- Date -->
-          <div class="flex items-center gap-1 shrink-0">
+      </div>
+      </div>
+
+      <!-- MOBILE -->
+      <div class="min-[1100px]:hidden px-4 text-center">
+
+        <div class="flex flex-nowrap justify-center items-center gap-4 text-[12px] text-neutral-600 overflow-hidden">
+
+          <!-- Time -->
+          <div class="flex items-center gap-2 shrink-0 whitespace-nowrap">
             <svg class="w-6 h-6 opacity-70" fill="none" stroke="currentColor" stroke-width="1.2">
               <circle cx="12" cy="12" r="9"></circle>
               <path d="M12 7v5l3 3"></path>
             </svg>
-            <span class="whitespace-nowrap">
-              {{date format="MMMM D, YYYY"}}
-            </span>
+            <span class="tracking-tight">{{date format="MMMM D, YYYY h:mm A [ET]"}}</span>
           </div>
 
-          <!-- Location -->
-          <div class="flex items-center gap-1 shrink-0">
+          <!-- location -->
+          <div class="flex items-center gap-2 shrink-0 whitespace-nowrap">
             <svg class="w-6 h-6 opacity-70" fill="none" stroke="currentColor" stroke-width="1.2">
               <path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10z"></path>
               <circle cx="12" cy="11" r="2.5"></circle>
             </svg>
-            <span class="whitespace-nowrap">
-              Brooklyn, USA
-            </span>
+            <span>Brooklyn, USA</span>
+          </div>
+
+          <!-- Issuer -->
+          <div class="flex items-center gap-2 shrink-0 whitespace-nowrap">
+            <span class="opacity-70">Issue No.</span>
+            <span class="w-5 h-5 flex items-center justify-center border border-neutral-300 rounded-full text-[10px]">0</span>
+            <span class="w-5 h-5 flex items-center justify-center border border-neutral-300 rounded-full text-[10px]">1</span>
+            <span class="w-5 h-5 flex items-center justify-center border border-neutral-300 rounded-full text-[10px]">6</span>
+          </div>
+
+          <!-- App version -->
+          <div class="flex items-center gap-2 shrink-0 whitespace-nowrap">
+            <span class="opacity-70">App Version</span>
+            <span class="w-5 h-5 flex items-center justify-center border border-neutral-300 rounded-full text-[10px]">1</span>
+            <span class="w-5 h-5 flex items-center justify-center border border-neutral-300 rounded-full text-[10px]">2</span>
+            <span class="w-5 h-5 flex items-center justify-center border border-neutral-300 rounded-full text-[10px]">0</span>
           </div>
 
         </div>
 
-        <!-- TITLE -->
-        <h1 class="text-4xl font-semibold text-center tracking-tight mt-4">
-          Dia Weekly
-        </h1>
-
       </div>
 
     </div>
+
+  </div>
+
+  <!-- MOBILE TITLE BELOW BORDER -->
+  <div class="min-[1100px]:hidden text-center pt-4">
+    <h1 class="text-5xl font-semibold tracking-tight">
+      Dia Weekly
+    </h1>
   </div>
 
   <!-- SUBTEXT BELOW BORDER -->
