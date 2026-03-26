@@ -1,20 +1,91 @@
-{{!< default}} 
+{{!< default}} <!DOCTYPE html>
+  <html lang="en">
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>{{site.title}}</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-</head>
-<body class="bg-gradient-to-b from-white to-blue-100 min-h-screen font-sans text-gray-900">
+  <head>
+    <meta charset="UTF-8">
+    <title>{{site.title}}</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
 
-  <!-- Hero Section -->
-  <main class="text-center py-16 px-4">
-    <h1 class="text-4xl md:text-5xl font-serif font-bold mb-12">
-      Don’t think about the next step. Take it.
-    </h1>
-  </main>
+  <body class="bg-white min-h-screen font-sans text-gray-900">
 
-</body>
-</html>
+    <!-- FIXED BACKGROUND (stays at viewport bottom while scrolling) -->
+    <div aria-hidden="true" class="fixed bottom-0 left-0 right-0 h-[200px] z-0 pointer-events-none" style="background-image: linear-gradient(
+    0deg, 
+    #B1BDFF 0%, 
+    rgba(154, 191, 255, 0.85) 33%, 
+    rgba(177, 215, 255, 0.85) 66%, 
+    rgba(229, 255, 254, 0) 100% );">
+    </div>
+
+    <div class="relative z-10 rounded-2xl overflow-hidden">
+      <!-- Hero Section -->
+      <main class="text-center pt-16 pb-4 px-4">
+        <h1 class="text-4xl md:text-5xl font-serif font-bold mb-12">
+          Don’t think about the next step. Take it.
+        </h1>
+      </main>
+
+      <div class="max-w-5xl mx-auto gap-10 items-center px-6">
+
+        <!-- Image -->
+        <div class="rounded-2xl overflow-hidden shadow-lg">
+          <img src="/content/images/dia-browser-1.png" alt="UI preview" class="w-full max-h-[550px]" />
+        </div>
+
+        <!-- ROW 1 -->
+        <div class="grid md:grid-cols-2 gap-12 items-center mt-24 mb-20">
+
+          <!-- TEXT -->
+          <div>
+            <h3 class="text-lg font-semibold mb-4">
+              Getting a PR reviewed or merged is worth celebrating.
+            </h3>
+            <p class="text-gray-600 leading-relaxed">
+              As you complete a review or merge a PR, you’ll see subtle animations that signal the transition from
+              in-progress to done—so you don’t just do the work, you can celebrate it, too.
+            </p>
+          </div>
+
+          <!-- IMAGE -->
+          <div class="rounded-2xl overflow-hidden shadow-lg order-2 md:order-1">
+            <img src="/content/images/dia-browser-2.png" class="w-full object-contain" />
+
+            <!-- NUMBER BADGE -->
+            <div
+              class="absolute -top-4 -left-4 bg-white rounded-full shadow-md w-10 h-10 flex items-center justify-center font-semibold">
+              1
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- ROW 2 -->
+        <div class="grid md:grid-cols-2 gap-12 items-center mt-20">
+
+          <!-- IMAGE -->
+          <div class="rounded-2xl overflow-hidden shadow-lg order-2 md:order-1">
+            <img src="/content/images/dia-browser-2.png" class="w-full object-contain" />
+          </div>
+
+          <!-- TEXT -->
+          <div class="order-1 md:order-2">
+            <h3 class="text-lg font-semibold mb-4">
+              Clean up without the guesswork.
+            </h3>
+            <p class="text-gray-600 leading-relaxed">
+              When your PR merges and Dia cleans things up, you’ll see it happen. No second-guessing whether something
+              is still active or already done.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </body>
+
+  </html>
